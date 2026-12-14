@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14460.31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="a0L-3I-fmR">
+    <device id="retina6_1" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14460.20"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--सुभाषितानि-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController modalPresentationStyle="pageSheet" id="BYZ-38-t0r" customClass="ViewController" customModule="subhashitani" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
+                        <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
+                    </layoutGuides>
+                    <view key="view" opaque="NO" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="808"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <activityIndicatorView contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" animating="YES" style="whiteLarge" translatesAutoresizingMaskIntoConstraints="NO" id="Kfw-e0-ojC">
+                                <rect key="frame" x="188.5" y="385.5" width="37" height="37"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="37" id="Zh0-kG-rhW"/>
+                                    <constraint firstAttribute="width" constant="37" id="sn2-Rz-7UI"/>
+                                </constraints>
+                                <color key="color" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </activityIndicatorView>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" indicatorStyle="white" keyboardDismissMode="interactive" translatesAutoresizingMaskIntoConstraints="NO" id="evD-KX-Rug">
+                                <rect key="frame" x="5" y="10" width="404" height="718"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="सुभाषित [ Subhashit ]" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iht-GX-e7y">
+                                        <rect key="frame" x="115" y="2" width="174" height="24"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                        <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                                        <color key="textColor" red="1" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" alpha="0.80000000000000004" contentMode="scaleToFill" scrollEnabled="NO" minimumZoomScale="0.0" maximumZoomScale="0.0" keyboardDismissMode="interactive" editable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EkN-sz-Mso">
+                                        <rect key="frame" x="10" y="28" width="384" height="38"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                        <color key="tintColor" cocoaTouchSystemColor="darkTextColor"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                        <dataDetectorType key="dataDetectorTypes" shipmentTrackingNumber="YES"/>
+                                    </textView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Transliteration" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bGs-OZ-mtZ">
+                                        <rect key="frame" x="140.5" y="68" width="123" height="24"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                                        <color key="textColor" red="0.97600239515304565" green="0.058154858648777008" blue="0.15553057193756104" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" scrollEnabled="NO" keyboardDismissMode="interactive" editable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8IP-py-wwg">
+                                        <rect key="frame" x="10" y="94" width="384" height="38"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                    </textView>
+                                    <textView opaque="NO" multipleTouchEnabled="YES" contentMode="top" indicatorStyle="white" minimumZoomScale="0.0" maximumZoomScale="0.0" keyboardDismissMode="interactive" editable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7vd-wt-eWf" userLabel="Englisharth">
+                                        <rect key="frame" x="10" y="226" width="384" height="246"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                        <color key="tintColor" white="0.0" alpha="1" colorSpace="calibratedWhite"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="246" id="mT1-S4-ngT"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                    </textView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Marathi Meaning" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="93r-dS-RFd">
+                                        <rect key="frame" x="129" y="134" width="146" height="24"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                                        <color key="textColor" red="0.97600239519999998" green="0.058154858650000002" blue="0.1555305719" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" scrollEnabled="NO" keyboardDismissMode="interactive" editable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JlI-qG-RrC" userLabel="Marathiarth">
+                                        <rect key="frame" x="10" y="160" width="384" height="38"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                    </textView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="English Meaning" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PZc-6C-cke" userLabel="English Meaning">
+                                        <rect key="frame" x="130" y="200" width="144" height="24"/>
+                                        <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                                        <color key="textColor" red="1" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="8IP-py-wwg" firstAttribute="top" secondItem="bGs-OZ-mtZ" secondAttribute="bottom" constant="2" id="2t4-Ma-olF"/>
+                                    <constraint firstItem="EkN-sz-Mso" firstAttribute="centerX" secondItem="evD-KX-Rug" secondAttribute="centerX" id="4Sd-LX-XMh"/>
+                                    <constraint firstAttribute="trailing" secondItem="8IP-py-wwg" secondAttribute="trailing" constant="10" id="5zD-Vk-VJv"/>
+                                    <constraint firstItem="8IP-py-wwg" firstAttribute="centerX" secondItem="evD-KX-Rug" secondAttribute="centerX" id="92F-av-S5U"/>
+                                    <constraint firstItem="PZc-6C-cke" firstAttribute="centerX" secondItem="evD-KX-Rug" secondAttribute="centerX" id="9i7-QF-Avv"/>
+                                    <constraint firstAttribute="trailing" secondItem="7vd-wt-eWf" secondAttribute="trailing" constant="10" id="9if-Po-2or"/>
+                                    <constraint firstItem="93r-dS-RFd" firstAttribute="top" secondItem="8IP-py-wwg" secondAttribute="bottom" constant="2" id="Acq-Pa-U7l"/>
+                                    <constraint firstItem="EkN-sz-Mso" firstAttribute="top" secondItem="iht-GX-e7y" secondAttribute="bottom" constant="2" id="Aho-Oq-O7t"/>
+                                    <constraint firstItem="JlI-qG-RrC" firstAttribute="top" secondItem="93r-dS-RFd" secondAttribute="bottom" constant="2" id="CMH-FP-5d3"/>
+                                    <constraint firstAttribute="bottom" secondItem="7vd-wt-eWf" secondAttribute="bottom" constant="2" id="F2W-wj-fhg"/>
+                                    <constraint firstItem="PZc-6C-cke" firstAttribute="top" secondItem="JlI-qG-RrC" secondAttribute="bottom" constant="2" id="GMK-TT-SbE"/>
+                                    <constraint firstItem="93r-dS-RFd" firstAttribute="centerX" secondItem="evD-KX-Rug" secondAttribute="centerX" id="Gb9-tw-6yp"/>
+                                    <constraint firstItem="JlI-qG-RrC" firstAttribute="centerX" secondItem="evD-KX-Rug" secondAttribute="centerX" id="M9x-OG-2Bd"/>
+                                    <constraint firstItem="bGs-OZ-mtZ" firstAttribute="centerX" secondItem="evD-KX-Rug" secondAttribute="centerX" id="Oeh-HP-Ce1"/>
+                                    <constraint firstAttribute="trailing" secondItem="EkN-sz-Mso" secondAttribute="trailing" constant="10" id="VsA-bV-CYU"/>
+                                    <constraint firstItem="7vd-wt-eWf" firstAttribute="centerX" secondItem="evD-KX-Rug" secondAttribute="centerX" id="YPC-aY-m7i"/>
+                                    <constraint firstItem="7vd-wt-eWf" firstAttribute="top" secondItem="PZc-6C-cke" secondAttribute="bottom" constant="2" id="cou-nr-Wfs"/>
+                                    <constraint firstItem="8IP-py-wwg" firstAttribute="leading" secondItem="evD-KX-Rug" secondAttribute="leading" constant="10" id="ehs-qu-wWl"/>
+                                    <constraint firstAttribute="trailing" secondItem="JlI-qG-RrC" secondAttribute="trailing" constant="10" id="h23-Po-54r"/>
+                                    <constraint firstItem="bGs-OZ-mtZ" firstAttribute="top" secondItem="EkN-sz-Mso" secondAttribute="bottom" constant="2" id="jaf-ZB-GIq"/>
+                                    <constraint firstItem="7vd-wt-eWf" firstAttribute="leading" secondItem="evD-KX-Rug" secondAttribute="leading" constant="10" id="jpF-z8-WOd"/>
+                                    <constraint firstItem="iht-GX-e7y" firstAttribute="top" secondItem="evD-KX-Rug" secondAttribute="top" constant="2" id="lAF-yv-J41"/>
+                                    <constraint firstItem="EkN-sz-Mso" firstAttribute="leading" secondItem="evD-KX-Rug" secondAttribute="leading" constant="10" id="q8O-ke-dB2"/>
+                                    <constraint firstItem="JlI-qG-RrC" firstAttribute="top" secondItem="93r-dS-RFd" secondAttribute="bottom" constant="2" id="qHO-C7-ei4"/>
+                                    <constraint firstItem="JlI-qG-RrC" firstAttribute="leading" secondItem="evD-KX-Rug" secondAttribute="leading" constant="10" id="s0c-cI-DiZ"/>
+                                    <constraint firstItem="iht-GX-e7y" firstAttribute="centerX" secondItem="evD-KX-Rug" secondAttribute="centerX" id="vBe-e3-vPa"/>
+                                </constraints>
+                            </scrollView>
+                            <toolbar clipsSubviews="YES" contentMode="scaleToFill" translucent="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JGO-83-q1a">
+                                <rect key="frame" x="0.0" y="730" width="414" height="44"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="hli-sT-jhz"/>
+                                </constraints>
+                                <items>
+                                    <barButtonItem systemItem="action" id="Ydk-nr-Aig">
+                                        <connections>
+                                            <action selector="share:" destination="BYZ-38-t0r" id="cOJ-Fa-ZgP"/>
+                                        </connections>
+                                    </barButtonItem>
+                                    <barButtonItem style="plain" systemItem="flexibleSpace" id="jdt-J2-zTk">
+                                        <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </barButtonItem>
+                                    <barButtonItem systemItem="play" id="BW8-WW-efo">
+                                        <color key="tintColor" white="0.0" alpha="1" colorSpace="calibratedWhite"/>
+                                        <connections>
+                                            <action selector="playpause:" destination="BYZ-38-t0r" id="egb-ei-Ad3"/>
+                                        </connections>
+                                    </barButtonItem>
+                                    <barButtonItem style="plain" systemItem="flexibleSpace" id="vAf-m3-KO2">
+                                        <color key="tintColor" white="0.0" alpha="1" colorSpace="calibratedWhite"/>
+                                    </barButtonItem>
+                                    <barButtonItem title="Dnyandeep" id="3dk-My-n1Z">
+                                        <color key="tintColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <connections>
+                                            <segue destination="8VF-0P-plf" kind="show" id="AVM-qZ-sPA"/>
+                                        </connections>
+                                    </barButtonItem>
+                                </items>
+                                <color key="tintColor" white="0.0" alpha="1" colorSpace="calibratedWhite"/>
+                            </toolbar>
+                        </subviews>
+                        <color key="backgroundColor" red="1" green="0.88785269609999995" blue="0.80659645420000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <gestureRecognizers/>
+                        <constraints>
+                            <constraint firstItem="JGO-83-q1a" firstAttribute="top" secondItem="evD-KX-Rug" secondAttribute="bottom" constant="2" id="4Nx-18-cdV"/>
+                            <constraint firstItem="evD-KX-Rug" firstAttribute="top" secondItem="y3c-jy-aDJ" secondAttribute="bottom" constant="10" id="FwE-vb-FPB"/>
+                            <constraint firstItem="evD-KX-Rug" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="5" id="YYA-fS-06T"/>
+                            <constraint firstItem="wfy-db-euE" firstAttribute="top" secondItem="JGO-83-q1a" secondAttribute="bottom" symbolic="YES" id="ZBD-Sl-Qcb"/>
+                            <constraint firstItem="Kfw-e0-ojC" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="amz-rc-M52"/>
+                            <constraint firstAttribute="trailing" secondItem="JGO-83-q1a" secondAttribute="trailing" id="dkE-zi-T6N"/>
+                            <constraint firstAttribute="trailing" secondItem="evD-KX-Rug" secondAttribute="trailing" constant="5" id="j1K-lF-9w9"/>
+                            <constraint firstItem="JGO-83-q1a" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="sbn-nt-wyN"/>
+                            <constraint firstItem="Kfw-e0-ojC" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="zwS-Yb-UkG"/>
+                        </constraints>
+                    </view>
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" title="सुभाषितानि" id="Wah-1Z-Cj0">
+                        <barButtonItem key="leftBarButtonItem" systemItem="bookmarks" id="NUw-0b-P3z">
+                            <connections>
+                                <segue destination="Kql-Ac-FRV" kind="presentation" identifier="list" modalPresentationStyle="currentContext" modalTransitionStyle="coverVertical" id="3tC-0u-yik"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" title="Shuffle" image="shuffle-icon.png" id="658-Hl-hMc">
+                            <color key="tintColor" white="0.33333333333333331" alpha="1" colorSpace="calibratedWhite"/>
+                            <connections>
+                                <action selector="refresh:" destination="BYZ-38-t0r" id="CXd-kO-q0N"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <simulatedNavigationBarMetrics key="simulatedTopBarMetrics" translucent="NO" prompted="NO"/>
+                    <connections>
+                        <outlet property="Englisharth" destination="7vd-wt-eWf" id="AF4-fO-OJO"/>
+                        <outlet property="Marathiarth" destination="JlI-qG-RrC" id="kIK-iJ-2Wz"/>
+                        <outlet property="activityindicator" destination="Kfw-e0-ojC" id="z1F-pt-eaN"/>
+                        <outlet property="english" destination="bGs-OZ-mtZ" id="dOf-Ly-N0a"/>
+                        <outlet property="marathi" destination="PZc-6C-cke" id="HAg-LR-IJX"/>
+                        <outlet property="myToolBar" destination="JGO-83-q1a" id="plF-bt-T1M"/>
+                        <outlet property="playPauseBtn" destination="BW8-WW-efo" id="nqr-OD-1ZF"/>
+                        <outlet property="subhashit" destination="EkN-sz-Mso" id="qxd-7c-aNm"/>
+                        <outlet property="subhashittran" destination="8IP-py-wwg" id="ntg-OI-ztg"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1937.68115942029" y="129.24107142857142"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="La0-wy-FUR">
+            <objects>
+                <viewController id="8VF-0P-plf" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="4Rg-LC-MBk"/>
+                        <viewControllerLayoutGuide type="bottom" id="kbt-L3-9vh"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="erZ-y5-4CO">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="808"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="top" fixedFrame="YES" keyboardDismissMode="interactive" editable="NO" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="h3E-88-iVN">
+                                <rect key="frame" x="20" y="20" width="374" height="746"/>
+                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                <color key="backgroundColor" red="0.99113243818283081" green="0.88368886709213257" blue="0.80318558216094971" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <mutableString key="text">Dnyandeep Mobile App Support Websites
+www.dnyandeep.com
+www.dnyandeep.net
+www.sanskritdeepika.org
+
+Dnyandeep - iOS Apps
+
+1.मराठी पाढे:There are 2 to 30 multiplication tables in Marathi medium for kids education with audio clips
+ 
+2.संस्कृत-व्याकरण : t is very useful for learning Sanskrit language through Marathi medium. Listing and search facility for Dhatu(verb),Naam(noun) and sarvnaam(pronoun) tables, with audio clips that serve as a pronunciation guide.
+ 
+3.Sanskrit-English dictionary:This is a unique English - Sanskrit two way dictionary
+
+searchable alphabetically or category wise. It is very useful for learning Sanskrit language through English medium.
+ 
+4.मराठी-संस्कृत शब्दकोश: This is a unique Marathi - Sanskrit two way dictionary
+
+searchable alphabetically or category wise. It is very useful for learning Sanskrit language through Marathi medium.                       
+                                      Copyright © Dnyandeep Infotech 2018</mutableString>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                <dataDetectorType key="dataDetectorTypes" link="YES"/>
+                            </textView>
+                        </subviews>
+                        <color key="backgroundColor" red="1" green="0.88785269609999995" blue="0.80659645420000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="RcK-VY-VnZ" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1960.8695652173915" y="912.72321428571422"/>
+        </scene>
+        <!--Catagories-->
+        <scene sceneID="tvb-2c-vMT">
+            <objects>
+                <viewController id="Kql-Ac-FRV" customClass="catagories" customModule="subhashitani" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="cM6-gr-IYk"/>
+                        <viewControllerLayoutGuide type="bottom" id="ajf-Y8-dJo"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="GCo-jB-x2A">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <searchBar contentMode="redraw" searchBarStyle="prominent" placeholder="search in Devanagari" showsCancelButton="YES" translatesAutoresizingMaskIntoConstraints="NO" id="tGS-6C-P3I">
+                                <rect key="frame" x="0.0" y="54" width="414" height="56"/>
+                                <color key="barTintColor" red="0.9784353375" green="0.34517669680000002" blue="0.31332391500000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <textInputTraits key="textInputTraits" enablesReturnKeyAutomatically="YES"/>
+                                <connections>
+                                    <outlet property="delegate" destination="Kql-Ac-FRV" id="mIo-Eg-kxq"/>
+                                </connections>
+                            </searchBar>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" keyboardDismissMode="interactive" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="g1L-nx-7Na">
+                                <rect key="frame" x="0.0" y="110" width="414" height="752"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="ListItem" textLabel="jmy-X7-p2J" style="IBUITableViewCellStyleDefault" id="4h6-3Y-kBz">
+                                        <rect key="frame" x="0.0" y="28" width="414" height="44"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="4h6-3Y-kBz" id="s1R-Jb-wZn">
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="43.5"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" tag="100" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="      Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="jmy-X7-p2J">
+                                                    <rect key="frame" x="20" y="0.0" width="374" height="43.5"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="Kql-Ac-FRV" id="eLt-QR-0OC"/>
+                                    <outlet property="delegate" destination="Kql-Ac-FRV" id="QL6-LX-WC4"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="tGS-6C-P3I" firstAttribute="leading" secondItem="GCo-jB-x2A" secondAttribute="leading" id="BjR-5M-bAw"/>
+                            <constraint firstAttribute="trailing" secondItem="tGS-6C-P3I" secondAttribute="trailing" id="DLS-S0-fGo"/>
+                            <constraint firstItem="g1L-nx-7Na" firstAttribute="leading" secondItem="GCo-jB-x2A" secondAttribute="leading" id="Hc9-Eu-2lg"/>
+                            <constraint firstItem="g1L-nx-7Na" firstAttribute="top" secondItem="tGS-6C-P3I" secondAttribute="bottom" id="Jd1-R8-9Gq"/>
+                            <constraint firstItem="ajf-Y8-dJo" firstAttribute="top" secondItem="g1L-nx-7Na" secondAttribute="bottom" id="bVI-qO-XQW"/>
+                            <constraint firstAttribute="trailing" secondItem="g1L-nx-7Na" secondAttribute="trailing" id="juG-YR-FQU"/>
+                            <constraint firstItem="tGS-6C-P3I" firstAttribute="top" secondItem="cM6-gr-IYk" secondAttribute="bottom" constant="10" id="rnS-WV-YEk"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="searchBar" destination="tGS-6C-P3I" id="IhW-Ub-5gf"/>
+                        <outlet property="tView" destination="g1L-nx-7Na" id="LwS-XR-k0b"/>
+                        <segue destination="a0L-3I-fmR" kind="show" identifier="subhashitdetail" id="35Z-1Y-O6M"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="lBF-B9-VMW" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3444.9275362318845" y="136.60714285714286"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="cM1-4N-hkk">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="a0L-3I-fmR" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <simulatedNavigationBarMetrics key="simulatedTopBarMetrics" prompted="NO"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="8MY-o4-6at">
+                        <rect key="frame" x="0.0" y="44" width="414" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="ASW-gm-4u1"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="tfQ-0e-0he" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1039.1304347826087" y="136.95652173913044"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="shuffle-icon.png" width="25" height="25"/>
+    </resources>
+</document>
